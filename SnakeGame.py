@@ -8,6 +8,11 @@ TILE_SIZE = 25
 WINDOW_WIDTH = TILE_SIZE * COLS
 WINDOW_HEIGHT = TILE_SIZE * ROWS
 
+class Tile: 
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
 
 window = tkinter.Tk() 
 window.title("Snake")
@@ -26,5 +31,7 @@ window_x = int((screen_width/2)- (window_width/2))
 window_y = int((screen_height/2)- (window_height/2))
 
 window.geometry(f"{window_width}x{window_height}+{window_x}+{window_y}")
+
+snake = Tile(5*TILE_SIZE, 5*TILE_SIZE)
 
 window.mainloop()
