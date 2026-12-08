@@ -38,6 +38,7 @@ snake_body = []
 velocityX = 0
 velocityY = 0
 game_over = False 
+score = 0
 
 def change_direction(e): 
     global velocityX, velocityY
@@ -76,6 +77,7 @@ def move():
         snake_body.append(Tile(food.x, food.y))
         food.x = random.randint(0, COLS-1) * TILE_SIZE
         food.y = random.randint(0, ROWS-1) * TILE_SIZE
+        score += 1
 
     for i in range(len(snake_body)-1, -1, -1 ):
         tile = snake_body[i]
