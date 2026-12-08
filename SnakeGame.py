@@ -84,7 +84,6 @@ def move():
         if score % 5 == 0:
             specialFood.x = random.randint(0, COLS - 1) * TILE_SIZE
             specialFood.y = random.randint(0, ROWS - 1) * TILE_SIZE
-            print("yellow food spawn")
             specialFoodActive = True
 
     for i in range(len(snake_body)-1, -1, -1 ):
@@ -109,6 +108,9 @@ def draw():
 
     canvas.create_rectangle(food.x, food.y, food.x + TILE_SIZE, food.y + TILE_SIZE, fill = "red")
     canvas.create_rectangle(snake.x, snake.y, snake.x + TILE_SIZE, snake.y + TILE_SIZE, fill = "lime green")
+
+    if specialFoodActive:
+        canvas.create_rectangle(specialFood.x, specialFood.y, specialFood.x + TILE_SIZE, specialFood.y + TILE_SIZE, fill = "yellow")
 
 
     window.after(100, draw)
