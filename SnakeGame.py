@@ -37,6 +37,9 @@ food = Tile(10*TILE_SIZE, 10*TILE_SIZE)
 velocityX = 0
 velocityY = 0
 
+def change_direction(e): 
+    print(e) 
+
 def draw():
     global snake
 
@@ -46,5 +49,7 @@ def draw():
     window.after(100, draw)
 
 draw()
+
+window.bind("<KeyRelease>", change_direction)
 
 window.mainloop()
