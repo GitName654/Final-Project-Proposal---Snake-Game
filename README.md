@@ -1,5 +1,7 @@
 SNAKE PROJECT
+
 GITHUB LINK: https://github.com/GitName654/Final-Project-Proposal---Snake-Game.git
+
 YOUTUBE LINK: https://youtube.com/shorts/RIvyON4KDrA?feature=share
 
 This project is essentially the snake game, where there is a snake that you control and a point system that randomly spawns points across the game-field. 
