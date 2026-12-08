@@ -7,3 +7,10 @@ TILE_SIZE = 25
 
 WINDOW_WIDTH = TILE_SIZE * COLS
 WINDOW_HEIGHT = TILE_SIZE * ROWS
+
+
+window = tkinter.Tk() 
+window.title("Snake")
+window.resizable(False, False)
+
+window.mainloop()
