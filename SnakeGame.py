@@ -37,9 +37,12 @@ food = Tile(10*TILE_SIZE, 10*TILE_SIZE)
 snake_body = []
 velocityX = 0
 velocityY = 0
+game_over = False 
 
 def change_direction(e): 
     global velocityX, velocityY
+    if (game_over):
+        return
 
     if(e.keysym == "Up" and velocityY != 1):
         velocityX = 0
