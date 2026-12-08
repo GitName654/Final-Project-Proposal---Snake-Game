@@ -15,6 +15,8 @@ There is some additional functionality to this game and that's with the inclusio
 FILES
 inside of this GitHub are the Markdown file and Python code file
   - MARKDOWN FILE
+    - Requirements.md
+      - Lists the third party features that were used in the creation of this project
     - proposal.md
       - States the project proposal that I've written down on what this game would be as well as a timeline and goals of what I hope to achieve in making this game
   - PYTHON FILE
