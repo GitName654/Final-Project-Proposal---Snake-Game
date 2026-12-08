@@ -13,4 +13,8 @@ window = tkinter.Tk()
 window.title("Snake")
 window.resizable(False, False)
 
+canvas = tkinter.Canvas(window, bg = "black", width = WINDOW_WIDTH, height = WINDOW_HEIGHT)
+canvas.pack()
+window.update()
+
 window.mainloop()
