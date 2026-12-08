@@ -96,6 +96,11 @@ def move():
             tile.x = prev_tile.x
             tile.y = prev_tile.y
 
+    if (specialFoodActive and snake.x == specialFood.x and snake.y == specialFood.y):
+        if len(snake_body) > 0:
+            snake_body.pop()
+        specialFoodActive = False
+
     snake.x += velocityX * TILE_SIZE
     snake.y += velocityY * TILE_SIZE
 
