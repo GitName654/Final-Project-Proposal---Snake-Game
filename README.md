@@ -16,12 +16,13 @@ There is some additional functionality to this game and that's with the inclusio
   - It's useful for prolonging the playtime of the game as it makes it easier for the player to avoid colliding with themselves or the wall triggering the game over function
 
 FILES
-inside of this GitHub are the Markdown file and Python code file
+inside of this GitHub are the Markdown file, Text file, and Python code file
   - MARKDOWN FILE
-    - Requirements.md
-      - Lists the third party features that were used in the creation of this project
     - proposal.md
       - States the project proposal that I've written down on what this game would be as well as a timeline and goals of what I hope to achieve in making this game
+  - TEXT FILE
+    - Requirements.txt
+      - Lists the third party features that were used in the creation of this project
   - PYTHON FILE
     - SnakeGame.py
       - Includes the code of the game that I've created as well as all the pushes and commits that I've created during the duration of the creation of this project
