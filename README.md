@@ -14,12 +14,12 @@ There is some additional functionality to this game and that's with the inclusio
 
 FILES
 inside of this GitHub are the Markdown file and Python code file
-  MARKDOWN FILE
-    proposal.md
-      States the project proposal that I've written down on what this game would be as well as a timeline and goals of what I hope to achieve in making this game
-  PYTHON FILE
-    SnakeGame.py
-      Includes the code of the game that I've created as well as all the pushes and commits that I've created during the duration of the creation of this project
+  - MARKDOWN FILE
+    - proposal.md
+      - States the project proposal that I've written down on what this game would be as well as a timeline and goals of what I hope to achieve in making this game
+  - PYTHON FILE
+    - SnakeGame.py
+      - Includes the code of the game that I've created as well as all the pushes and commits that I've created during the duration of the creation of this project
 
 I think a future area of improvement is improving the point spawning system as sometimes it's not perfect and if you were to play the game long enough the points would have a chance of spawning where the body of the snake is
 Another improvement would be potentially adding more different types of foods that the snake is able to consume which would have varying effects on the player
