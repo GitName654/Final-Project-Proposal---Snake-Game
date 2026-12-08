@@ -2,9 +2,10 @@ SNAKE PROJECT
 GITHUB LINK: https://github.com/GitName654/Final-Project-Proposal---Snake-Game.git
 YOUTUBE LINK: https://youtube.com/shorts/RIvyON4KDrA?feature=share
 
-This project is essentially the snake game, where there is a snake that you control and a point system that randomly spawns points across the game-field
-Every time that the snake collides with the point is updates the game score and it lengthens the length of the snake that you control by one
-There is no clear win condition of this game and essentially you just try to achieve the highest score that you can possible manage without losing the game
+This project is essentially the snake game, where there is a snake that you control and a point system that randomly spawns points across the game-field. 
+Every time that the snake collides with the point is updates the game score and it lengthens the length of the snake that you control by one. 
+There is no clear win condition of this game and essentially you just try to achieve the highest score that you can possible manage without losing the game.
+
 The lose conditions of the game are simple
   - if the snake collides with the wall of the window the program enters a lose state where you can no longer play and the points that you've amassed are printed onto the screen
   - if the snake collides into its own body instead the program will still enter a lose state where you can no longer play and the points that you've amassed are printed onto the screen
@@ -23,5 +24,5 @@ inside of this GitHub are the Markdown file and Python code file
     - SnakeGame.py
       - Includes the code of the game that I've created as well as all the pushes and commits that I've created during the duration of the creation of this project
 
-I think a future area of improvement is improving the point spawning system as sometimes it's not perfect and if you were to play the game long enough the points would have a chance of spawning where the body of the snake is
+I think a future area of improvement is improving the point spawning system as sometimes it's not perfect and if you were to play the game long enough the points would have a chance of spawning where the body of the snake is. 
 Another improvement would be potentially adding more different types of foods that the snake is able to consume which would have varying effects on the player
