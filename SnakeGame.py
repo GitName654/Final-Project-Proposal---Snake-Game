@@ -58,7 +58,19 @@ def change_direction(e):
         velocityY = 0
 
 def move(): 
-    global snake
+    global snake, food, snake_body, game_over
+
+    if (game_over):
+        return
+
+    if(snake.x < 0 or snake.x >= WINDOW_WIDTH or snake.y < 0 or snake.y >= WINDOW_HEIGHT):
+        game_over = True
+        return
+
+    for tile in snake_body:
+        if (snake.x == tile.x and snake.y == tile.y):
+            game_over = True
+            return
 
     if (snake.x == food.x and snake.y == food.y):
         snake_body.append(Tile(food.x, food.y))
