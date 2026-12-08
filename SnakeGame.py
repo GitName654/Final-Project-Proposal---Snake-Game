@@ -61,7 +61,7 @@ def change_direction(e):
         velocityY = 0
 
 def move(): 
-    global snake, food, snake_body, game_over, score 
+    global snake, food, snake_body, game_over, score, specialFood, specialFoodActive
 
     if (game_over):
         return
@@ -80,6 +80,12 @@ def move():
         food.x = random.randint(0, COLS-1) * TILE_SIZE
         food.y = random.randint(0, ROWS-1) * TILE_SIZE
         score += 1
+
+        if score % 5 == 0:
+            specialFood.x = random.randint(0, COLS - 1) * TILE_SIZE
+            specialFood.y = random.randint(0, ROWS - 1) * TILE_SIZE
+            print("yellow food spawn")
+            specialFoodActive = True
 
     for i in range(len(snake_body)-1, -1, -1 ):
         tile = snake_body[i]
