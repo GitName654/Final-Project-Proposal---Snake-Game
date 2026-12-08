@@ -37,4 +37,10 @@ snake = Tile(5*TILE_SIZE, 5*TILE_SIZE)
 def draw():
     global snake
 
+    canvas.create_rectangle(snake.x, snake.y, snake.x + TILE_SIZE, snake.y + TILE_SIZE, fill = "lime green")
+
+    window.after(100, draw)
+
+draw()
+
 window.mainloop()
