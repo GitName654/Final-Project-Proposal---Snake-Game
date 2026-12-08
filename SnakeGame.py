@@ -38,7 +38,22 @@ velocityX = 0
 velocityY = 0
 
 def change_direction(e): 
-    print(e) 
+    global velocityX, velocityY
+
+    if(e.keysym == "Up"):
+        velocityX = 0
+        velocityY = -1
+    elif(e.keysym == "Down"):
+        velocityX = 0
+        velocityY = 1
+    elif(e.keysym == "Left"):
+        velocityX = -1
+        velocityY = 0
+    elif(e.keysym == "Right"):
+        velocityX = 1
+        velocityY = 0
+
+
 
 def draw():
     global snake
