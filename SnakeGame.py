@@ -59,7 +59,7 @@ def change_direction(e):
         velocityY = 0
 
 def move(): 
-    global snake, food, snake_body, game_over
+    global snake, food, snake_body, game_over, score 
 
     if (game_over):
         return
@@ -94,7 +94,7 @@ def move():
 
 
 def draw():
-    global snake
+    global snake, food, snake_body, game_over, score
     move()
 
     canvas.delete("all")
@@ -107,6 +107,11 @@ def draw():
 
     for tile in snake_body:
         canvas.create_rectangle(tile.x, tile.y, tile.x + TILE_SIZE, tile.y + TILE_SIZE, fill = "lime green")
+
+    if (game_over):
+        canvas.create_text(WINDOW_WIDTH/2, WINDOW_HEIGHT/2, font = "Arial 20", text = f"Game Over: {score}", fill = "white")
+    else:
+        canvas.create_text(30, 20, font = "Arial 10", text = f"Score: {score}", fill = "white")
 
 draw()
 
