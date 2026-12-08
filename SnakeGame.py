@@ -53,10 +53,16 @@ def change_direction(e):
         velocityX = 1
         velocityY = 0
 
+def move(): 
+    global snake
+
+    snake.x += velocityX * TILE_SIZE
+    snake.y += velocityY * TILE_SIZE
 
 
 def draw():
     global snake
+    move()
 
     canvas.create_rectangle(snake.x, snake.y, snake.x + TILE_SIZE, snake.y + TILE_SIZE, fill = "lime green")
     canvas.create_rectangle(food.x, food.y, food.x + TILE_SIZE, food.y + TILE_SIZE, fill = "red")
